@@ -565,6 +565,27 @@
       "snapshot_file": "monitoring.md",
       "bytes": 5931,
       "sha256": "0d93cceef582726502191891dcd6994d57650525ba47bd50da082387283caa73"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/browser.md",
+      "checked_on": "2026-12-01",
+      "snapshot_file": "browser.txt",
+      "bytes": 18831,
+      "sha256": "620ca9da78da75e26f2c30fc41d6f9269ca1c1fa5d776d6066ddf719be29d846"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/cloud.md",
+      "checked_on": "2026-12-01",
+      "snapshot_file": "cloud.txt",
+      "bytes": 4318,
+      "sha256": "7e5d80856add211c38110adb041da9d6480723b184c081f76905cbcc47baed33"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/environments/cloud-environments.md",
+      "checked_on": "2026-12-01",
+      "snapshot_file": "cloud-environments.txt",
+      "bytes": 30958,
+      "sha256": "e829ecd9d1963e4bdf11b6dc2def30e9eac8a8f67fbc20ee7654b99a3194a312"
     }
   ],
   "model_comparison_sources": [
