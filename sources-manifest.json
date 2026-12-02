@@ -586,6 +586,34 @@
       "snapshot_file": "cloud-environments.txt",
       "bytes": 30958,
       "sha256": "e829ecd9d1963e4bdf11b6dc2def30e9eac8a8f67fbc20ee7654b99a3194a312"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/releases/latest",
+      "checked_on": "2026-12-02",
+      "snapshot_file": "release.txt",
+      "bytes": 338344,
+      "sha256": "981125682fd3f0702a136ae2e7245122a70543393189bd33dc9039a5e0cc797e"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/62583",
+      "checked_on": "2026-12-02",
+      "snapshot_file": "pr-62583.json",
+      "bytes": 17317,
+      "sha256": "2e69cc32d6c7960217ba9d1afd1403e59bcb8564e344e68ca3f0de39d3374e0a"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/62687",
+      "checked_on": "2026-12-02",
+      "snapshot_file": "pr-62687.json",
+      "bytes": 17109,
+      "sha256": "8c7d8f60f8e233d9036af511a5636d8fd0fd72da744ccfe962f316eda8e83050"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/62858",
+      "checked_on": "2026-12-02",
+      "snapshot_file": "pr-62858.json",
+      "bytes": 17264,
+      "sha256": "7c84e1d755ed100f37b53a026966acda216f1783c8ddb7c7399b7b4635f9405d"
     }
   ],
   "model_comparison_sources": [
