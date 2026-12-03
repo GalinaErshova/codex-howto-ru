@@ -614,6 +614,20 @@
       "snapshot_file": "pr-62858.json",
       "bytes": 17264,
       "sha256": "7c84e1d755ed100f37b53a026966acda216f1783c8ddb7c7399b7b4635f9405d"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/models.md",
+      "checked_on": "2026-12-03",
+      "snapshot_file": "models.txt",
+      "bytes": 21708,
+      "sha256": "6ac9a1df2dd5e11ff321cc7b63d711a5f849f919e5b8f3e8ea8a7f8440dbcdbd"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/changelog",
+      "checked_on": "2026-12-03",
+      "snapshot_file": "changelog.html",
+      "bytes": 5284278,
+      "sha256": "c3f837f63353d55b59f98c52916ebf9e7a13c171d37c27bda2b0df150a0611d9"
     }
   ],
   "model_comparison_sources": [
