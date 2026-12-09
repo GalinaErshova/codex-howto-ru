@@ -663,6 +663,41 @@
       "snapshot_file": "pr-63515.json",
       "bytes": 17444,
       "sha256": "7788f4d3e7a8ac17572831e867b47b4ed7882c4a45d53531c636e848e6549635"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/releases/latest",
+      "checked_on": "2026-12-09",
+      "snapshot_file": "release.txt",
+      "bytes": 345449,
+      "sha256": "fe185a72c0819b22fc578571a6e9e387aa83909375f7b7bcd00fcf4c5d41f837"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/cli.md",
+      "checked_on": "2026-12-09",
+      "snapshot_file": "cli.txt",
+      "bytes": 6289,
+      "sha256": "4ec6980b43a15dcdc1a4a9afde3175c180892932300028782f02e68b0f9d1ba4"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/65586",
+      "checked_on": "2026-12-09",
+      "snapshot_file": "pr-65586.json",
+      "bytes": 17640,
+      "sha256": "ecdd23e47da6b87488c9f2e9cd66fa185fe69d1e319e366e7ee44162d8178de7"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/65094",
+      "checked_on": "2026-12-09",
+      "snapshot_file": "pr-65094.json",
+      "bytes": 17404,
+      "sha256": "42cdc938c83f9dffa1029e9707c201e9f923a439bf6a3079a953c666a29128fa"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/65211",
+      "checked_on": "2026-12-09",
+      "snapshot_file": "pr-65211.json",
+      "bytes": 17207,
+      "sha256": "d6538f5abd1dcf43f97f5ed84caf1153dc78da939f6f87742e909ee865ddf521"
     }
   ],
   "model_comparison_sources": [
