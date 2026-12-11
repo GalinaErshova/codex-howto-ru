@@ -240,9 +240,9 @@ OpenAI выпустила GPT-6.2 Sol и GPT-6.2 Astra 17 ноября для Co
 | GPT-6 Luna | `gpt-6-luna` |
 | GPT-6.1 Terra | `gpt-6.1-terra` |
 | GPT-6.2 Sol | `gpt-6.2-sol` |
-| GPT-6.2 Astra | `gpt-6.2-astra` |
+| GPT-6.3 Astra, если доступна | `gpt-6.3-astra` |
 
-Для доступных моделей 6.2 команды PowerShell — `codex -m gpt-6.2-sol` и `codex -m gpt-6.2-astra`. Они открывают сессию с выбранной моделью. [Примеры CLI OpenAI](https://learn.chatgpt.com/docs/models).
+Для доступных текущих моделей команды PowerShell — `codex -m gpt-6.2-sol` и `codex -m gpt-6.3-astra`. Они открывают сессию с выбранной моделью. [Примеры CLI OpenAI](https://learn.chatgpt.com/docs/models).
 
 Например, `codex -m gpt-6.1-terra` выбирает Terra при запуске CLI. Это команда начала модельной сессии, а не бесплатная проверка справки. Для Terra документация требует CLI **0.159.0+**; базовая проверка руководства на 0.144.5 не подтверждает её запуск. Ради чтения обновляться не нужно.
 
