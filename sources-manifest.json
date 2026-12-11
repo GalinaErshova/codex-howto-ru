@@ -733,6 +733,48 @@
       "snapshot_file": "pr-66360.json",
       "bytes": 17477,
       "sha256": "c0d9ef946980ad78c7d9caea7e26f3738c039edcfbbb7e095b39370a4ac70e98"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/releases/latest",
+      "checked_on": "2026-12-11",
+      "snapshot_file": "release.txt",
+      "bytes": 329838,
+      "sha256": "58e7d0da0c4023d5517c380052560de2033a2e20a7f2f7cc07ec6c5f56532334"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/releases/tags/rust-v0.177.0",
+      "checked_on": "2026-12-11",
+      "snapshot_file": "release1770.json",
+      "bytes": 333820,
+      "sha256": "5650f7f570f788b5d258ff7a63cf0d2b53591e1100e78358e5e51c2816126afa"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/models.md",
+      "checked_on": "2026-12-11",
+      "snapshot_file": "models.txt",
+      "bytes": 22149,
+      "sha256": "06a26a7b5cceb379316b3acee52f7df074326d3f08fcd14a4846bf29803ddf19"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/browser.md",
+      "checked_on": "2026-12-11",
+      "snapshot_file": "browser.txt",
+      "bytes": 18831,
+      "sha256": "ae6e61af9d59d1e78b7a65dc96f174a2c67bd560968fda680cb2cd28bcb480ae"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra.md",
+      "checked_on": "2026-12-11",
+      "snapshot_file": "astra63.txt",
+      "bytes": 4157,
+      "sha256": "95202ed5d9d37e2960ecb2b03878483d4e5688cad13cdd94f89a6d5921a19dfb"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/long-running-work.md",
+      "checked_on": "2026-12-11",
+      "snapshot_file": "persistent.txt",
+      "bytes": 10291,
+      "sha256": "4c46ebb4afeba303060203608d00c1242aa77c05c5f1088132101ef165930e64"
     }
   ],
   "model_comparison_sources": [
