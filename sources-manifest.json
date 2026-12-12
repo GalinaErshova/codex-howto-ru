@@ -775,6 +775,20 @@
       "snapshot_file": "persistent.txt",
       "bytes": 10291,
       "sha256": "4c46ebb4afeba303060203608d00c1242aa77c05c5f1088132101ef165930e64"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/releases/latest",
+      "checked_on": "2026-12-12",
+      "snapshot_file": "release.txt",
+      "bytes": 330162,
+      "sha256": "107ff0145354cd52a0d44e4df0bcd64e070e3c89c9d98d2b5aed7429f52869a1"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/67276",
+      "checked_on": "2026-12-12",
+      "snapshot_file": "pr-67276.json",
+      "bytes": 17298,
+      "sha256": "9faab135d0137dfe45fd6ce1617937cdd8f17964af07223baa1ee0ae1cab17eb"
     }
   ],
   "model_comparison_sources": [
