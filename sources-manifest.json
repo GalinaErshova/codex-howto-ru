@@ -789,6 +789,34 @@
       "snapshot_file": "pr-67276.json",
       "bytes": 17298,
       "sha256": "9faab135d0137dfe45fd6ce1617937cdd8f17964af07223baa1ee0ae1cab17eb"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/whats-new/chat-and-work.md",
+      "checked_on": "2026-12-14",
+      "snapshot_file": "chat-and-work.txt",
+      "bytes": 1785,
+      "sha256": "ffc6e168c928610659ddb47e3a16cdebbc07f01e7e27429ba671eaac1e519979"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/models.md",
+      "checked_on": "2026-12-14",
+      "snapshot_file": "models.txt",
+      "bytes": 21612,
+      "sha256": "1b132871cdadb9c27b378b41e4d9c3725db467d96c281d9f5da5d59d610be4f7"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/browser.md",
+      "checked_on": "2026-12-14",
+      "snapshot_file": "browser.txt",
+      "bytes": 18400,
+      "sha256": "ceb66581f7f51d3c80630fac62e71c1b4eebfc1c45ad50772f75e43648e09575"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/changelog",
+      "checked_on": "2026-12-14",
+      "snapshot_file": "changelog.html",
+      "bytes": 2667104,
+      "sha256": "08ab9f46d8e9ec97f03d66ee64dcae487ea1927c93698394224e1b1bec7496fe"
     }
   ],
   "model_comparison_sources": [
