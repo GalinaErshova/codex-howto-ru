@@ -866,6 +866,48 @@
       "snapshot_file": "voice.md",
       "bytes": 4756,
       "sha256": "e5fed4eac74baf4ec1393cf61fe2388972a05fd72b75a55292168aa2ec91291e"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/releases/latest",
+      "checked_on": "2026-12-18",
+      "snapshot_file": "release.txt",
+      "bytes": 345227,
+      "sha256": "3a1b848544eb7005baf5f9306413b831b4baec98168236264ad11815f01d2b65"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/68006",
+      "checked_on": "2026-12-18",
+      "snapshot_file": "pr-68006.json",
+      "bytes": 16989,
+      "sha256": "843ba6375be09eff191d6e80e2c2d4ce5b4915b26062b7c63121f5d3c7d305a6"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/68016",
+      "checked_on": "2026-12-18",
+      "snapshot_file": "pr-68016.json",
+      "bytes": 17191,
+      "sha256": "a665d5005ff4bacd1841445c67f24901eb2e62b3af6b88295475c4b4ff1ced58"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/68029",
+      "checked_on": "2026-12-18",
+      "snapshot_file": "pr-68029.json",
+      "bytes": 17206,
+      "sha256": "8265f4db72a1db0ab9b6874caaabf7998b0795d35793036caf60b70af998db44"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/67665",
+      "checked_on": "2026-12-18",
+      "snapshot_file": "pr-67665.json",
+      "bytes": 17216,
+      "sha256": "e10178de0a1dd57fef9c50acdff214ff9c2a3f4dd5a25b9c1431ba08697bbf27"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/67933",
+      "checked_on": "2026-12-18",
+      "snapshot_file": "pr-67933.json",
+      "bytes": 17315,
+      "sha256": "0f67a58c7cad11ff37ae992c0bca4dfc1364bc089e861a3cf1253cfc4030b49b"
     }
   ],
   "model_comparison_sources": [
