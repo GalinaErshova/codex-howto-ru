@@ -866,6 +866,55 @@
       "snapshot_file": "voice.md",
       "bytes": 4756,
       "sha256": "e5fed4eac74baf4ec1393cf61fe2388972a05fd72b75a55292168aa2ec91291e"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/releases/latest",
+      "checked_on": "2026-12-23",
+      "snapshot_file": "release.txt",
+      "bytes": 345652,
+      "sha256": "4298271c4b394390c01144c32acf81b5e449c7c320797c916faceec74594f59a"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/68884",
+      "checked_on": "2026-12-23",
+      "snapshot_file": "pr-68884.json",
+      "bytes": 17455,
+      "sha256": "e7a7a7689afa4da86c0d37718975eb36b2e13e409db86bf3591df1f5c3c71449"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/68976",
+      "checked_on": "2026-12-23",
+      "snapshot_file": "pr-68976.json",
+      "bytes": 17097,
+      "sha256": "6c28e4e897a0487a677231fe292041110151d97c3aeb1c9a4a2eb3db5383775d"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/68767",
+      "checked_on": "2026-12-23",
+      "snapshot_file": "pr-68767.json",
+      "bytes": 17274,
+      "sha256": "e1ea20aff879aaf0cdfd8c94b9d4692fb56b2f8f347dac4fe768c5311b3f1d3b"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/68642",
+      "checked_on": "2026-12-23",
+      "snapshot_file": "pr-68642.json",
+      "bytes": 17253,
+      "sha256": "64478317d80f5f67316980f15b6c901060d2c2e875cf18c53e5f6a0b03ebe017"
+    },
+    {
+      "url": "https://api.github.com/repos/openai/codex/pulls/68370",
+      "checked_on": "2026-12-23",
+      "snapshot_file": "pr-68370.json",
+      "bytes": 17084,
+      "sha256": "a5a88952bd9ea773d8fba73f2790620a3970f633a67f4ebb65fd349337c6a1e1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/codex/rust-v0.180.0/codex-rs/core/src/config/mod.rs",
+      "checked_on": "2026-12-23",
+      "snapshot_file": "config-0180.rs",
+      "bytes": 243604,
+      "sha256": "822670ff6907cc9f7c41e15b879e29e52099d375ca70ff586f5be183c91cf9ca"
     }
   ],
   "model_comparison_sources": [
