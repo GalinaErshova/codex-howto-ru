@@ -915,6 +915,27 @@
       "snapshot_file": "config-0180.rs",
       "bytes": 243604,
       "sha256": "822670ff6907cc9f7c41e15b879e29e52099d375ca70ff586f5be183c91cf9ca"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "checked_on": "2026-12-25",
+      "snapshot_file": "sound-help.html",
+      "bytes": 77124,
+      "sha256": "274d4129823fd4ba4d874d5f6afa17af7f4e427fe5000e7169392ce77d88294f"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "checked_on": "2026-12-25",
+      "snapshot_file": "chatgpt-release-notes.html",
+      "bytes": 950892,
+      "sha256": "21b26dd7910e7687ddb1a4b1cdea443d05364113bbbdb88ecc04defd2004f41b"
+    },
+    {
+      "url": "https://deploymentsafety.openai.com/sound",
+      "checked_on": "2026-12-25",
+      "snapshot_file": "sound-system-card.html",
+      "bytes": 59454,
+      "sha256": "0052761809c84e71c4d2ba4079cdc654fb9bcdaf0132ad3067a2e629dca8005e"
     }
   ],
   "model_comparison_sources": [
