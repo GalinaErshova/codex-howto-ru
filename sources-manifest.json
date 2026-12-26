@@ -936,6 +936,13 @@
       "snapshot_file": "sound-system-card.html",
       "bytes": 59454,
       "sha256": "0052761809c84e71c4d2ba4079cdc654fb9bcdaf0132ad3067a2e629dca8005e"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex",
+      "checked_on": "2026-12-26",
+      "snapshot_file": "usage-resets.html",
+      "bytes": 97164,
+      "sha256": "e671bbcb67ddeeebfcafbc1e6cf11c819e5542921fa34a9d977d5f1708f25b16"
     }
   ],
   "model_comparison_sources": [
